@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: 216 100% 50%;
+}
+body {
+  @apply bg-neutral-950 text-white;
+}
+.glass {
+  backdrop-filter: blur(10px);
+  background: linear-gradient(135deg, rgba(255,255,255,0.08), rgba(255,255,255,0.02));
+  border: 1px solid rgba(255,255,255,0.1);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4), inset 0 0 0 1px rgba(255,255,255,0.05);
+}
+.neon {
+  box-shadow: 0 0 20px rgba(0,150,255,0.5), inset 0 0 30px rgba(0,150,255,0.2);
+}
+.card-tilt {
+  transform-style: preserve-3d;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.card-tilt:hover {
+  box-shadow: 0 20px 50px rgba(0,0,0,.6);
+}
+.gradient-border {
+  position: relative;
+}
+.gradient-border::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  z-index: -1;
+  border-radius: inherit;
+  background: conic-gradient(from 180deg at 50% 50%, #00f 0deg, #0ff 120deg, #0f0 240deg, #00f 360deg);
+  filter: blur(8px);
+  opacity: .35;
+}
+/* Receipt 3D paper */
+.paper {
+  background: linear-gradient(180deg, rgba(255,255,255,.9), rgba(255,255,255,.6));
+  border: 1px dashed rgba(0,0,0,.2);
+  color: #111;
+}
